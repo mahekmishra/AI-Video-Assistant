@@ -160,11 +160,20 @@ The application will open in your browser.
 
 ## Application Screenshots
 
-### 1. Home Page <img width="1915" height="958" alt="home" src="https://github.com/user-attachments/assets/b5902c40-a9f8-4284-b4ae-d39037d80825" />
-### 2. Video Input <img width="1917" height="965" alt="video-input" src="https://github.com/user-attachments/assets/bcc38d18-228e-4d63-b3f0-c5c294969a4b" />
-### 3. Video Transcription <img width="1917" height="967" alt="transcript" src="https://github.com/user-attachments/assets/8ab534aa-140a-4923-9f56-6ac74d0bcfe2" />
-### 4. AI-Generated Summary <img width="1916" height="965" alt="summary" src="https://github.com/user-attachments/assets/599c314d-0bbc-49dc-8a68-7ba29edb8070" />
-### 5. Interactive Video Chat (Q&A) <img width="1917" height="952" alt="question-answering" src="https://github.com/user-attachments/assets/507918a7-8b62-4ae7-9a9b-797d10819df9" />
+### 1. Home Page
+<img width="1915" height="958" alt="home" src="https://github.com/user-attachments/assets/b5902c40-a9f8-4284-b4ae-d39037d80825" />
+
+### 2. Video Input
+<img width="1917" height="965" alt="video-input" src="https://github.com/user-attachments/assets/bcc38d18-228e-4d63-b3f0-c5c294969a4b" />
+
+### 3. Video Transcription
+<img width="1917" height="967" alt="transcript" src="https://github.com/user-attachments/assets/8ab534aa-140a-4923-9f56-6ac74d0bcfe2" />
+
+### 4. AI-Generated Summary
+<img width="1916" height="965" alt="summary" src="https://github.com/user-attachments/assets/599c314d-0bbc-49dc-8a68-7ba29edb8070" />
+
+### 5. Interactive Video Chat (Q&A)
+<img width="1917" height="952" alt="question-answering" src="https://github.com/user-attachments/assets/507918a7-8b62-4ae7-9a9b-797d10819df9" />
 
 ## Developed By
 
